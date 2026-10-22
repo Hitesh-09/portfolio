@@ -11,10 +11,16 @@ export interface ProjectCardProps extends React.HTMLAttributes<HTMLDivElement> {
   description: string;
   link: string;
   linkText?: string;
+  objectFit?: "cover" | "contain";
+  imgBg?: string;
 }
 
 const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
-  ({ className, imgSrc, title, description, link, linkText = "View Project", ...props }, ref) => {
+  ({ className, imgSrc, title, description, link, linkText = "View Project", objectFit, imgBg, ...props }, ref) => {
+    // Project graphics on white background need 'contain' with breathing room so words and details don't get cut off.
+    const isContain = objectFit ? objectFit === "contain" : imgSrc.startsWith("/projects/");
+    const bgClass = imgBg || (isContain ? "bg-white" : "bg-black/40");
+
     return (
       <div
         ref={ref}
@@ -25,11 +31,16 @@ const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
         {...props}
       >
         {/* Card Image Section */}
-        <div className="aspect-video overflow-hidden">
+        <div className={cn("relative aspect-video w-full overflow-hidden flex items-center justify-center", bgClass, isContain ? "p-3.5" : "")}>
           <img
             src={imgSrc}
             alt={title}
-            className="h-full w-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-110"
+            className={cn(
+              "h-full w-full transition-transform duration-500 ease-in-out",
+              isContain
+                ? "object-contain group-hover:scale-[1.03]"
+                : "object-cover group-hover:scale-105"
+            )}
             loading="lazy"
           />
         </div>
