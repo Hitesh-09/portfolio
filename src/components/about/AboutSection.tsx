@@ -41,7 +41,7 @@ export function AboutSection() {
             variants={FADE_UP_ANIMATION_VARIANTS}
             className="text-lg sm:text-xl text-white/60 max-w-2xl leading-relaxed mt-4"
           >
-            Hey there! I am Hitesh, a 4th-year Computer Science and Engineering undergraduate at SRM Institute of Science and Technology. I am deeply passionate about cloud architecture, building scalable backends, and crafting digital experiences that live at the intersection of rigorous engineering and premium design.
+            Hey there! I am Hitesh Shimpi, a Computer Science and Engineering undergraduate at SRM Institute of Science and Technology (CGPA: 8.72). I specialize in Backend Development, Machine Learning, and Deep Learning—with hands-on experience building scalable APIs, AI-driven applications, and AWS cloud infrastructure using Python, FastAPI, Docker, and modern Data Engineering tools.
           </motion.p>
         </motion.div>
 
@@ -110,9 +110,9 @@ export function AboutSection() {
                 <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mb-6">
                   <span className="font-mono text-sm font-bold text-white tracking-tighter">SRM</span>
                 </div>
-                <h3 className="text-xl font-light mb-2">B.Tech CSE</h3>
+                <h3 className="text-xl font-light mb-2">B.Tech CSE · CGPA 8.72</h3>
                 <p className="text-white/50 leading-relaxed text-sm">
-                  4th-year undergrad at SRM Institute of Science and Technology.
+                  SRM Institute of Science and Technology, Chennai (Aug 2023 – May 2027).
                 </p>
               </motion.div>
 
@@ -124,9 +124,9 @@ export function AboutSection() {
                 className="bg-white/[0.03] border border-white/10 p-8 rounded-3xl hover:bg-white/[0.05] transition-colors"
               >
                 <Cpu className="w-8 h-8 text-white/80 mb-6 stroke-[1.5]" />
-                <h3 className="text-xl font-light mb-2">Cloud & Infra</h3>
+                <h3 className="text-xl font-light mb-2">AI/ML, Cloud &amp; Data</h3>
                 <p className="text-white/50 leading-relaxed text-sm">
-                  Actively exploring cloud-native architectures and highly available systems.
+                  3× AWS Certified. Building RAG &amp; agentic AI apps, serverless AWS backends, PySpark ETL, and Dockerized systems.
                 </p>
               </motion.div>
             </div>
@@ -141,14 +141,18 @@ export function AboutSection() {
           transition={{ duration: 1, delay: 0.5 }}
           className="w-full border-t border-white/10 pt-12 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-8"
         >
-          <div className="flex gap-12">
+          <div className="flex flex-wrap gap-12">
             <div>
-              <div className="text-4xl font-light">4+</div>
-              <div className="text-white/40 text-sm font-mono mt-2 tracking-wider">HACKATHONS</div>
+              <div className="text-4xl font-light">3×</div>
+              <div className="text-white/40 text-sm font-mono mt-2 tracking-wider">AWS CERTIFIED</div>
             </div>
             <div>
-              <div className="text-4xl font-light">15+</div>
-              <div className="text-white/40 text-sm font-mono mt-2 tracking-wider">PROJECTS SHIPPED</div>
+              <div className="text-4xl font-light">2</div>
+              <div className="text-white/40 text-sm font-mono mt-2 tracking-wider">INTERNSHIPS</div>
+            </div>
+            <div>
+              <div className="text-4xl font-light">8.72</div>
+              <div className="text-white/40 text-sm font-mono mt-2 tracking-wider">B.TECH CGPA</div>
             </div>
           </div>
           

@@ -266,8 +266,8 @@ export function LetsWorkTogether() {
             Have a project in mind? I&apos;d love to hear about it. Let&apos;s create something exceptional together.
           </p>
           <div className="flex flex-col items-center gap-2 mt-1">
-            <a href="mailto:hiteishshimpi@gmail.com" className="text-sm sm:text-base tracking-widest text-white/60 hover:text-white transition-colors">
-              hiteishshimpi@gmail.com
+            <a href="mailto:hiteshshimpi45@gmail.com" className="text-sm sm:text-base tracking-widest text-white/60 hover:text-white transition-colors">
+              hiteshshimpi45@gmail.com
             </a>
             <a href="tel:+918055181811" className="text-sm sm:text-base tracking-widest text-white/60 hover:text-white transition-colors">
               +91 80551 81811

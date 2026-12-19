@@ -40,7 +40,7 @@ export function HeroContent() {
           variants={itemVariants}
           className="text-white/60 text-sm md:text-base font-mono mb-4 tracking-wider uppercase"
         >
-          Backend Engineer · AI/ML Developer
+          Backend · AI/ML · Cloud & Data
         </motion.p>
         
         <motion.h1
@@ -54,7 +54,7 @@ export function HeroContent() {
           variants={itemVariants}
           className="text-lg md:text-xl lg:text-2xl text-white/70 max-w-2xl mb-12 font-light leading-relaxed"
         >
-          I build backend systems, AI-powered applications, and data-driven software.
+          I build scalable APIs, AI-driven applications, and cloud-native backend systems with Python, FastAPI, AWS, and modern web frameworks.
         </motion.p>
 
         <motion.div variants={itemVariants} className="flex flex-col sm:flex-row items-start sm:items-center gap-4">

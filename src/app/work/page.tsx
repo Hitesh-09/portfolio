@@ -8,46 +8,45 @@ export default function WorkPage() {
           My <span className="text-white/40">Projects</span>
         </h1>
         <p className="text-white/60 text-lg max-w-2xl font-light">
-          A collection of my recent projects, featuring scalable backends, interactive frontends, and AI integrations.
+          Featured projects spanning full-stack engineering, event-driven AWS serverless architectures, deep learning, agentic AI, and RAG systems.
         </p>
       </div>
 
       <div className="grid w-full grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3">
         <ProjectCard
           title="Edulink"
-          description="Academic Study Collaboration Platform designed to enhance peer learning and connect students through structured resources."
+          description="Full-stack collaborative study platform with real-time messaging, study groups, and resource sharing. Deployed to 50+ users with 500+ weekly visits."
           imgSrc="/projects/edulink.png"
           link="https://github.com/Hitesh-09/Edulink"
+          tags={["React.js", "Tailwind CSS", "Node.js", "Express.js", "FastAPI", "REST APIs", "SQL"]}
         />
         <ProjectCard
-          title="ParamSetu"
-          description="Parametric Insurance Platform for Delivery Riders ensuring instant, data-driven payouts based on external triggers."
-          imgSrc="/projects/paramsetu.png"
-          link="https://github.com/Hitesh-09/ParamSetu"
+          title="MonsoonLens"
+          description="Event-driven serverless web app to crowdsource and visualize real-time geotagged urban waterlogging incidents, with Amazon SNS municipal alerting and DynamoDB TTL lifecycle management."
+          imgSrc="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2940&auto=format&fit=crop"
+          link="https://github.com/Hitesh-09"
+          tags={["React.js", "Leaflet", "AWS Lambda", "API Gateway", "DynamoDB", "Amazon SNS", "Python"]}
         />
         <ProjectCard
-          title="Retinal Disease Classification"
-          description="Advanced deep learning pipeline to detect and classify various retinal diseases from medical imaging scans."
+          title="MRD Classification"
+          description="Multi-label retinal disease classification system built with transfer learning (EfficientNet & DenseNet) on 5,000+ retinal images, using Grad-CAM visualizations for interpretability."
           imgSrc="/projects/retinal.png"
           link="https://github.com/Hitesh-09/retinal-disease-classification"
+          tags={["Python", "TensorFlow", "Keras", "EfficientNet", "DenseNet", "Grad-CAM"]}
         />
         <ProjectCard
-          title="Agentguard"
-          description="A robust security and monitoring layer designed specifically for LLMs and autonomous AI agents."
-          imgSrc="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=2834&auto=format&fit=crop"
-          link="https://github.com/Hitesh-09/Agentguard"
+          title="Atheo | Job Platform"
+          description="Agentic AI job application platform serving 50+ users with stateful LangGraph workflows for JD analysis, resume matching, skill gap identification, cover letters, and interview prep."
+          imgSrc="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2832&auto=format&fit=crop"
+          link="https://github.com/Hitesh-09"
+          tags={["Next.js", "TypeScript", "FastAPI", "LangGraph", "Gemini API", "Supabase", "PostgreSQL"]}
         />
         <ProjectCard
-          title="KrishiMitra"
-          description="Scalable backend platform for managing farmer data with REST APIs, built for agri-tech applications."
-          imgSrc="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=2940&auto=format&fit=crop"
-          link="https://github.com/Hitesh-09/KrishiMitra"
-        />
-        <ProjectCard
-          title="TrainMate"
-          description="A smart mobile application for searching train schedules, seat availability, and optimizing travel options."
-          imgSrc="/projects/trainmate.png"
-          link="https://github.com/Hitesh-09/TrainMate"
+          title="DocuMind"
+          description="Generative AI document assistant using RAG for contextual Q&A across PDFs, featuring text chunking, embeddings, ChromaDB semantic retrieval, and source-cited Gemini responses."
+          imgSrc="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=2940&auto=format&fit=crop"
+          link="https://github.com/Hitesh-09"
+          tags={["Python", "FastAPI", "LangChain", "Gemini API", "React.js", "ChromaDB", "RAG"]}
         />
       </div>
     </main>

@@ -15,8 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Hitesh | Software Engineer",
-  description: "Portfolio of Hitesh, Software Engineer",
+  title: "Hitesh Shimpi | Backend & AI/ML Engineer",
+  description:
+    "Portfolio of Hitesh Shimpi — Computer Science student skilled in Backend Development, Machine Learning, Deep Learning, FastAPI, AWS, Data Engineering, and AI-driven applications.",
 };
 
 export default function RootLayout({

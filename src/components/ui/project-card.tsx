@@ -11,12 +11,13 @@ export interface ProjectCardProps extends React.HTMLAttributes<HTMLDivElement> {
   description: string;
   link: string;
   linkText?: string;
+  tags?: string[];
   objectFit?: "cover" | "contain";
   imgBg?: string;
 }
 
 const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
-  ({ className, imgSrc, title, description, link, linkText = "View Project", objectFit, imgBg, ...props }, ref) => {
+  ({ className, imgSrc, title, description, link, linkText = "View Project", tags, objectFit, imgBg, ...props }, ref) => {
     // Project graphics on white background need 'contain' with breathing room so words and details don't get cut off.
     const isContain = objectFit ? objectFit === "contain" : imgSrc.startsWith("/projects/");
     const bgClass = imgBg || (isContain ? "bg-white" : "bg-black/40");
@@ -51,6 +52,19 @@ const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
             {title}
           </h3>
           <p className="mt-4 flex-1 text-white/60 font-light leading-relaxed">{description}</p>
+
+          {tags && tags.length > 0 && (
+            <div className="mt-5 flex flex-wrap gap-2">
+              {tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] text-white/65 font-mono"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+          )}
           
           {/* Card Link/CTA */}
           <a
