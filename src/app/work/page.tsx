@@ -48,6 +48,34 @@ export default function WorkPage() {
           link="https://github.com/Hitesh-09"
           tags={["Python", "FastAPI", "LangChain", "Gemini API", "React.js", "ChromaDB", "RAG"]}
         />
+        <ProjectCard
+          title="AgentGuard"
+          description="Security, auditing, and observability gateway designed specifically for autonomous AI agents and LLMs."
+          imgSrc="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2832&auto=format&fit=crop"
+          link="https://github.com/Hitesh-09/Agentguard"
+          tags={["Python", "LangChain", "REST APIs"]}
+        />
+        <ProjectCard
+          title="KrishiMitra"
+          description="Scalable farmer data management platform providing agri-analytics and real-time farmer advisory."
+          imgSrc="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2940&auto=format&fit=crop"
+          link="https://github.com/Hitesh-09/KrishiMitra"
+          tags={["Node.js", "Express", "PostgreSQL"]}
+        />
+        <ProjectCard
+          title="TrainMate"
+          description="Smart mobile assistant for railway schedules, live seat tracking, and route optimization."
+          imgSrc="/projects/trainmate.png"
+          link="https://github.com/Hitesh-09/TrainMate"
+          tags={["React Native", "Flutter", "REST APIs"]}
+        />
+        <ProjectCard
+          title="ParamSetu"
+          description="Parametric insurance solution providing instant, automated micro-payouts for gig delivery riders."
+          imgSrc="/projects/paramsetu.png"
+          link="https://github.com/Hitesh-09/ParamSetu"
+          tags={["Python", "FastAPI", "Web3", "Smart Contracts"]}
+        />
       </div>
     </main>
   );
